@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>molvector - Download</title>
+  <meta name="description" content="Download the molvector standalone executable for Windows, macOS and Linux." />
+  <link rel="canonical" href="https://jacovellab.com/molvector" />
+  <link rel="icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="style.css?v=1.16" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    .mv-hero {
+      padding: 5rem 0 1rem;
+      text-align: center;
+    }
+    .mv-title {
+      font-size: clamp(2.25rem, 6vw, 3.25rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      color: var(--text);
+    }
+    .mv-version {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.2rem 0.65rem;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+    }
+    .mv-tagline {
+      max-width: 56ch;
+      margin: 1.25rem auto 0;
+      font-size: 1.05rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    .mv-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .mv-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      padding: 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+    }
+    .mv-card svg {
+      width: 32px;
+      height: 32px;
+      color: var(--text);
+    }
+    .mv-os {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .mv-meta {
+      font-size: 13px;
+      color: var(--hint);
+      text-align: left;
+      flex-grow: 1;
+    }
+    .mv-meta code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+    .mv-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1rem;
+      font-size: 14px;
+      font-weight: 600;
+      color: #fff;
+      background: var(--accent);
+      border-radius: var(--radius);
+      text-decoration: none;
+      transition: background 0.12s;
+    }
+    .mv-btn:hover { background: var(--accent-hover); }
+    .mv-btn[aria-disabled="true"] {
+      color: var(--hint);
+      background: transparent;
+      border: 1px dashed var(--border-strong);
+      pointer-events: none;
+      cursor: default;
+    }
+    .mv-section { margin-top: 3.5rem; }
+    .mv-section h2 {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--hint);
+      margin-bottom: 1rem;
+    }
+    .mv-section p, .mv-section li {
+      color: var(--muted);
+      font-size: 15px;
+      text-align: left;
+    }
+    .mv-section ul { padding-left: 1.25rem; }
+    .mv-section li + li { margin-top: 0.4rem; }
+    .mv-pre {
+      margin-top: 0.75rem;
+      padding: 0.9rem 1rem;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="mv-hero">
+      <h1 class="mv-title">molvector</h1>
+      <!-- TODO: update version number on each release -->
+      <span class="mv-version">v0.0.0</span>
+      <!-- TODO: replace with a one-line description of molvector -->
+      <p class="mv-tagline">Standalone executables of the molvector Python package. No Python installation required.</p>
+    </header>
+
+    <section aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading" class="section-heading">Download</h2>
+      <div class="mv-grid">
+
+        <!-- Windows -->
+        <div class="mv-card" id="download-windows">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3v-6Zm0 13 7.5 1v-7H3v6Zm8.5 1.1L21 21v-8.5h-9.5v7.1Zm0-15.2v7.1H21V3l-9.5 1.4Z"/></svg>
+          <div class="mv-os">Windows</div>
+          <div class="mv-meta">Windows 10 or later, 64-bit<br><code>molvector-win-x64.exe</code></div>
+          <!-- TODO: set href to the Windows executable and remove aria-disabled -->
+          <a class="mv-btn" href="#" aria-disabled="true" download>Coming soon</a>
+        </div>
+
+        <!-- macOS -->
+        <div class="mv-card" id="download-macos">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></svg>
+          <div class="mv-os">macOS</div>
+          <div class="mv-meta">macOS 12 or later, Apple silicon &amp; Intel<br><code>molvector-macos.dmg</code></div>
+          <!-- TODO: set href to the macOS build and remove aria-disabled -->
+          <a class="mv-btn" href="#" aria-disabled="true" download>Coming soon</a>
+        </div>
+
+        <!-- Linux -->
+        <div class="mv-card" id="download-linux">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12 15h5"/></svg>
+          <div class="mv-os">Linux</div>
+          <div class="mv-meta">x86-64, glibc 2.31 or later<br><code>molvector-linux-x64</code></div>
+          <!-- TODO: set href to the Linux executable and remove aria-disabled -->
+          <a class="mv-btn" href="#" aria-disabled="true" download>Coming soon</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="mv-section">
+      <h2>Getting started</h2>
+      <ul>
+        <li><strong>Windows:</strong> run <code>molvector-win-x64.exe</code>. If SmartScreen warns you, choose <em>More info &rarr; Run anyway</em>.</li>
+        <li><strong>macOS:</strong> open the <code>.dmg</code> and drag molvector to Applications. On first launch, right-click the app and choose <em>Open</em>.</li>
+        <li><strong>Linux:</strong> make the file executable, then run it:</li>
+      </ul>
+      <pre class="mv-pre">chmod +x molvector-linux-x64
+./molvector-linux-x64</pre>
+    </section>
+
+    <section class="mv-section">
+      <h2>Python package</h2>
+      <!-- TODO: confirm the package name / install command -->
+      <p>If you already use Python, you can install molvector with pip instead:</p>
+      <pre class="mv-pre">pip install molvector</pre>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Ugo Jacovella</span>
+      <span>molvector</span>
+    </footer>
+  </div>
+
+  <button id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Toggle theme"></button>
+  <script src="theme-toggle.js?v=2"></script>
+</body>
+</html>
