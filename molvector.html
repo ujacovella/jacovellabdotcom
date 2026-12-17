@@ -247,9 +247,7 @@
       <div class="section-heading">Getting started</div>
       <ul class="mv-steps">
         <li><strong>Windows</strong> &mdash; run <code>Molvector-Windows-x64.exe</code> and follow the installer, or unzip the portable version and run <code>Molvector.exe</code>. The app is not signed yet, so Windows may show &ldquo;Windows protected your PC&rdquo;: choose <em>More info &rarr; Run anyway</em>.</li>
-        <li><strong>macOS</strong> &mdash; open the <code>.dmg</code> and drag Molvector to Applications. The app is not signed yet, so on first launch right-click it and choose <em>Open</em>. If macOS says the app is damaged, run:
-          <pre class="mv-pre">xattr -dr com.apple.quarantine /Applications/Molvector.app</pre>
-        </li>
+        <li><strong>macOS</strong> &mdash; open the <code>.dmg</code> and drag Molvector to Applications. The app is not signed yet, so macOS blocks it the first time you open it. To allow it, open <em>System Settings &rarr; Privacy &amp; Security</em>, scroll down to the message about Molvector and click <em>Open Anyway</em>. You only need to do this once.</li>
         <li><strong>Linux</strong> &mdash; make the file executable, then run it:
           <pre class="mv-pre">chmod +x Molvector-Linux-x86_64.AppImage
 ./Molvector-Linux-x86_64.AppImage</pre>
