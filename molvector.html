@@ -6,7 +6,7 @@
   <title>molvector - Jacovella Group</title>
   <meta name="description" content="Download the molvector standalone executable for Windows, macOS and Linux." />
   <link rel="canonical" href="https://jacovellab.com/molvector" />
-  <link rel="icon" href="assets/icon.png" />
+  <link rel="icon" href="assets/molvector/molvector-favicon.png" />
   <link rel="stylesheet" href="style.css?v=1.16" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,7 +16,6 @@
     .mv-return {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
       height: 100%;
       padding: 0 0.25rem;
       font-size: 11.5px;
@@ -27,8 +26,21 @@
       transition: color 0.15s;
     }
     .mv-return:hover { color: var(--text); }
-    .mv-return svg { width: 14px; height: 14px; }
+    .mv-return svg { width: 14px; height: 14px; margin-right: 0.5rem; }
 
+    .mv-brand {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 0.75rem;
+    }
+    .mv-logo {
+      width: 96px;
+      height: 96px;
+      margin-left: -10px; /* the icon has transparent padding around its tile */
+      flex-shrink: 0;
+    }
+    .mv-brand h1 { margin-bottom: 0; }
     .mv-intro h1 {
       font-size: 28px;
       font-weight: 600;
@@ -166,7 +178,10 @@
   <div class="container">
     <section class="reveal mv-intro">
       <!-- TODO: update version number on each release -->
-      <h1>molvector <span class="mv-version">v0.0.0</span></h1>
+      <div class="mv-brand">
+        <img class="mv-logo" src="assets/molvector/molvector-logo.png" alt="molvector logo" width="96" height="96" />
+        <h1>molvector <span class="mv-version">v0.0.0</span></h1>
+      </div>
       <!-- TODO: replace with a one-line description of molvector -->
       <p>Standalone executables of the molvector Python package. No Python installation required.</p>
       <div class="mv-actions">
