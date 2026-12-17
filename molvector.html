@@ -35,10 +35,16 @@
       margin-bottom: 0.75rem;
     }
     .mv-logo {
-      width: 96px;
-      height: 96px;
-      margin-left: -10px; /* the icon has transparent padding around its tile */
+      width: 80px;
+      height: auto;
       flex-shrink: 0;
+    }
+    /* the logo is drawn in black: give it a light backing on the dark theme */
+    :root[data-theme="dark"] .mv-logo {
+      background: #e5e5ea;
+      border-radius: var(--radius-lg);
+      padding: 6px;
+      width: 92px;
     }
     .mv-brand h1 { margin-bottom: 0; }
     .mv-intro h1 {
@@ -179,7 +185,7 @@
     <section class="reveal mv-intro">
       <!-- TODO: update version number on each release -->
       <div class="mv-brand">
-        <img class="mv-logo" src="assets/molvector/molvector-logo.png" alt="molvector logo" width="96" height="96" />
+        <img class="mv-logo" src="assets/molvector/molvector-logo.png" alt="molvector logo" width="128" height="119" />
         <h1>molvector <span class="mv-version">v0.0.0</span></h1>
       </div>
       <!-- TODO: replace with a one-line description of molvector -->
