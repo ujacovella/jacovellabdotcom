@@ -39,13 +39,14 @@
       height: auto;
       flex-shrink: 0;
     }
-    /* the logo is drawn in black: give it a light backing on the dark theme */
-    :root[data-theme="dark"] .mv-logo {
-      background: #e5e5ea;
-      border-radius: var(--radius-lg);
-      padding: 6px;
-      width: 92px;
+    /* light theme: Windows logo; dark theme: macOS app icon (has its own light tile) */
+    .mv-logo-dark {
+      display: none;
+      width: 104px;
+      margin: -12px 0 -12px -12px; /* the icon has transparent padding around its tile */
     }
+    :root[data-theme="dark"] .mv-logo-light { display: none; }
+    :root[data-theme="dark"] .mv-logo-dark { display: block; }
     .mv-brand h1 { margin-bottom: 0; }
     .mv-intro h1 {
       font-size: 28px;
@@ -185,7 +186,8 @@
     <section class="reveal mv-intro">
       <!-- TODO: update version number on each release -->
       <div class="mv-brand">
-        <img class="mv-logo" src="assets/molvector/molvector-logo.png" alt="molvector logo" width="128" height="119" />
+        <img class="mv-logo mv-logo-light" src="assets/molvector/molvector-logo.png" alt="molvector logo" width="128" height="119" />
+        <img class="mv-logo mv-logo-dark" src="assets/molvector/molvector-logo-dark.png" alt="molvector logo" width="256" height="256" />
         <h1>molvector <span class="mv-version">v0.0.0</span></h1>
       </div>
       <!-- TODO: replace with a one-line description of molvector -->
